@@ -3,6 +3,7 @@ TODO: プロジェクト構成の話
 ## AndroidStudioで新規プロジェクト作成した時に作られるディレクトリ、ファイル
 - gradle関連 : この後説明します
   - `./build.gradle`
+  - `./app/build.gradle`
   - `./gradle/wrapper/*`
   - `./gradle.properties`
   - `./gradlew`
