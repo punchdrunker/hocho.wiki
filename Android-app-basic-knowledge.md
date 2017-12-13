@@ -10,7 +10,12 @@ TODO: プロジェクト構成の話
   - `./settings.gradle`
 - AndroidManifest.xml : この後説明します
 - プログラムソースコード
-- リソースファイル
+  - test用ソースコード  
+    `./app/src/test/java` または `app/src/androidTest/java` 以下に出力されているファイル
+  - アプリ用ソースコード  
+    `app/src/main/java/` 以下に出力されているファイル
+- リソースファイル  
+    `app/src/main/res/` 以下に出力されているファイル
 
 ## gradle
 - gradleとは?
