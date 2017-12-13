@@ -19,7 +19,8 @@ TODO: プロジェクト構成の話
     `app/src/main/res/` 以下に出力されているファイル
 
 ## gradle
-- gradleとは?
+- gradleとは?  
+androidで採用されているbuildシステム(要確認)
 - build.gradle から何がわかるか?
 ## AndroidManifest.xml
 - マニフェストの役割
