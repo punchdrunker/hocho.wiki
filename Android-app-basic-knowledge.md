@@ -8,6 +8,9 @@ TODO: プロジェクト構成の話
   - `./gradlew`
   - `./gradlew.bat`
   - `./settings.gradle`
+- AndroidManifest.xml : この後説明します
+- プログラムソースコード
+- リソースファイル
 
 ## gradle
 - gradleとは?
