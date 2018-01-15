@@ -20,8 +20,30 @@ TODO: プロジェクト構成の話
 
 ## gradle
 - gradleとは?  
-androidで採用されているbuildシステム(要確認)
+androidで採用されているbuildシステム
 - build.gradle から何がわかるか?
+  - プロジェクトトップのbuild.gradle  
+    プロジェクト全体の設定(buildに使うandroid用のプラグインの設定等)
+  - appの下のbuild.gradle  
+    作成されるアプリの設定(バージョン名等)  
+    依存してるライブラリの一覧  
+    その他アプリの設定  
+    例えば
+    ```
+    // androidのブロックでAndroid用の設定をする
+    android {
+        compileSdkVersion 27 //<- コンパイル対象のandroidSDKバージョン 下のtargetSdkVersionと同じにする
+        defaultConfig {
+            applicationId "tokyo.punchdrunker.hocho"  // <- アプリのID Play Store、端末上で一意になる識別子
+            minSdkVersion 21          // <- サポートする最小のandroidバージョン
+            targetSdkVersion 27       // <- ターゲットのandroidバージョン このバージョンによってRuntimePermissionなど一部挙動が変わる(基本的に最新に合わせたほうが良い)
+            buildToolsVersion versions.buildTools // <- buildに利用するツール郡の設定(Android plugin for Gradle 3.0.0以降なら設定しない場合最新が選択される)
+            versionCode 1  // <- アプリのバージョンコード
+            versionName "1.0"  // <- ユーザーが目にするバージョン名
+            testInstrumentationRunner "android.support.test.runner.AndroidJUnitRunner" // <- テスト用の設定
+        }
+    }
+    ```
 ## AndroidManifest.xml
 - マニフェストの役割
 - マニフェストから何がわかるか?
