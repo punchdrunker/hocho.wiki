@@ -45,5 +45,9 @@ androidで採用されているbuildシステム
     }
     ```
 ## AndroidManifest.xml
-- マニフェストの役割
+- マニフェストの役割  
+   androidがアプリのコードを実行する前に必要な情報を記述し、androidに伝える
+
 - マニフェストから何がわかるか?
+  - アプリのコンポーネント（アプリを構成するActivity、Service、Broadcast Receiver、Contents Provider）
+  - アプリがAPIの保護された部分へのアクセス、 他のアプリとやり取りする際に必要となるパーミッション
