@@ -1,11 +1,11 @@
 # Outline
 
-## 開発環境の準備
+## 開発環境の準備 5m
 
 * 開発用PCの推奨スペック
 * Android Studio
 
-## Android アプリの基礎知識
+## Android アプリの基礎知識 5m
 
 * プロジェクトの構成
 * gradle
@@ -13,50 +13,48 @@
 * Activity, Fragment, ライフサイクル
 * アプリのリソース管理
 
-## アプリのレイアウト作成
+## アプリのレイアウト作成 5m
 
 * xmlの書き方
 * 主要コンポーネント
 * ConstraintLayout
 * data binding
 
-## 通知
+## 通知 5m
 
 * 通知チャンネルについて
   * できればfirebaseなどのリモート通知も。。。
 
-## 非同期処理
+## 非同期処理 5m
 
 * スレッド
 * 非同期処理の歴史
 * Service
 
-## ネットワーク通信
+## ネットワーク通信 5m
 
 * okhttp + retrofit
 
-## データベース
+## アーキテクチャ設計と DI 5m
 
-* room
-
-## アーキテクチャ設計と DI
-
+* Fat activity問題
 * MVC / MVVM / MVP
 * architecture component
-* DI
 
-## テスト
+## テスト 5m
 
 * checkstyle, lint
 * junit
 
-## CI
+## CI 5m
 
 * CircleCIとか無料でいけるやつ
 
-## セキュリティ
+## デバッグ / 解析 10m
 
-## デバッグ / 解析
+ためしにクラッシュしてみる→スタックトレースが出る→調べる(ブレークポイント)→直す
+
+みたいな流れ
 
 * Android Studioの操作
 * adbなどコマンド系
