@@ -20,9 +20,10 @@
 * ConstraintLayout
 * data binding
 
-## メッセージングと通知
+## 通知
 
-* firebase
+* 通知チャンネルについて
+  * できればfirebaseなどのリモート通知も。。。
 
 ## 非同期処理
 
