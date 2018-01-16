@@ -7,7 +7,9 @@
 
 ## Android アプリの基礎知識
 
-* Android OSの概要
+* プロジェクトの構成
+* gradle
+* AndroidManifest.xml
 * Activity, Fragment, ライフサイクル
 * アプリのリソース管理
 
