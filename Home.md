@@ -5,7 +5,7 @@
 * 開発用PCの推奨スペック
 * Android Studio
 
-## Android アプリの基礎知識 5m
+## Android アプリの基礎知識 10m
 
 * プロジェクトの構成
 * gradle
@@ -45,10 +45,6 @@
 
 * checkstyle, lint
 * junit
-
-## CI 5m
-
-* CircleCIとか無料でいけるやつ
 
 ## デバッグ / 解析 10m
 
