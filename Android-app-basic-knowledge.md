@@ -1,12 +1,14 @@
 ## AndroidStudioで新規プロジェクト作成した時に作られるディレクトリ、ファイル
 - gradle関連 : この後説明します
-  - `./build.gradle`
-  - `./app/build.gradle`
-  - `./gradle/wrapper/*`
-  - `./gradle.properties`
-  - `./gradlew`
-  - `./gradlew.bat`
-  - `./settings.gradle`
+``` sh
+  ./build.gradle
+  ./app/build.gradle
+  ./gradle/wrapper/*
+  ./gradle.properties
+  ./gradlew
+  ./gradlew.bat
+  ./settings.gradle
+```
 - AndroidManifest.xml : この後説明します
 - プログラムソースコード
   - test用ソースコード  
