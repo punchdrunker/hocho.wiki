@@ -50,6 +50,19 @@ androidで採用されているbuildシステム
   - アプリのコンポーネント（アプリを構成するActivity、Service、Broadcast Receiver、Contents Provider）
   - アプリがAPIの保護された部分へのアクセス、 他のアプリとやり取りする際に必要となるパーミッション
 
+# NextStepのための参考資料
+- [プロジェクトの概要](https://developer.android.com/studio/projects/index.html)  
+    Androidのプロジェクトの構造や設定ファイルについて知るための資料
+- [ビルドの設定](https://developer.android.com/studio/build/index.html)
+- [Gradle Tips and Recipes](https://developer.android.com/studio/build/gradle-tips.html)  
+    gradleでbuildをcustomするためのtipsとサンプル
+- [システム パーミッション](https://developer.android.com/guide/topics/security/permissions.html)  
+    androidのパーミッションについて詳しく知るための資料  
+    RuntimePermission対象になるパーミッションとそうでないパーミッションの違いなどを知ることが出来る
+
+- [Android Studio Release Notes](https://developer.android.com/studio/releases/index.html)  
+    開発環境であるAndroidStudioの機能追加などの情報を知るための資料
+
 ***
 参考資料
 [アプリ マニフェスト](https://developer.android.com/guide/topics/manifest/manifest-intro.html)
