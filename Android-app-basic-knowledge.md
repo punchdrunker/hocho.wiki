@@ -49,3 +49,7 @@ androidで採用されているbuildシステム
 - マニフェストから何がわかるか?
   - アプリのコンポーネント（アプリを構成するActivity、Service、Broadcast Receiver、Contents Provider）
   - アプリがAPIの保護された部分へのアクセス、 他のアプリとやり取りする際に必要となるパーミッション
+
+***
+参考資料
+[アプリ マニフェスト](https://developer.android.com/guide/topics/manifest/manifest-intro.html)
