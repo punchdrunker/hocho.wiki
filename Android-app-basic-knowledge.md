@@ -61,26 +61,14 @@ androidで採用されているbuildシステム
     <!-- アプリで使用するハードウェアまたはソフトウェアの機能を定義 この場合カメラがない端末ではGoogle Playからダウンロードできない --> 
     <uses-feature android:name="android.hardware.camera" /> 
 
+    <!-- アプリケーション自体の属性を設定する ここではApplicationクラス、アプリアイコン、アプリ名、アプリ全体のスタイルについて設定している -->
     <application
-        android:name=".HochoApplication">
-        <!-- Activityの記述についてはActivityの章で説明 -->
+        android:name=".HochoApplication"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:theme="@style/AppTheme">
+        <!-- 各コンポーネントの記述については各コンポーネントの章で説明 -->
 
-        <service>
-            <intent-filter> . . . </intent-filter>
-            <meta-data/>
-        </service>
-
-        <receiver>
-            <intent-filter> . . . </intent-filter>
-            <meta-data />
-        </receiver>
-
-        <provider>
-            <grant-uri-permission />
-            <meta-data />
-            <path-permission />
-        </provider>
-        <uses-library />
     </application>
 </manifest>
 ```
