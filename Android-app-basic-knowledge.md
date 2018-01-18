@@ -85,7 +85,7 @@ androidで採用されているbuildシステム
 </manifest>
 ```
 
-# NextStepのための参考資料
+# NextStep
 - [プロジェクトの概要](https://developer.android.com/studio/projects/index.html)  
     Androidのプロジェクトの構造や設定ファイルについて知るための資料
 - [ビルドの設定](https://developer.android.com/studio/build/index.html)
