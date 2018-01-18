@@ -103,6 +103,10 @@ android {
    AndroidManifestについての詳細を知るための資料
 - [Android Studio Release Notes](https://developer.android.com/studio/releases/index.html)  
     開発環境であるAndroidStudioの機能追加などの情報を知るための資料
+- [Gradle User Guide](http://gradle.monochromeroad.com/docs/userguide/userguide.html)
+    gradleのドキュメント
+- [Android Plugin DSL Reference](http://google.github.io/android-gradle-dsl/current/)  
+    gradleのAndroidPluginの書式を知るための資料
 
 # 参考になりそうなセッション
 [Android Studio30分集中超絶技巧100選](https://droidkaigi.jp/2018/timetable?session=16011)
