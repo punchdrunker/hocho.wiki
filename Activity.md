@@ -25,7 +25,7 @@ AndroidManifest.xml内のActivityの記述の例
 ```
 
 # Activityのライフサイクル
-TODO:いつものライフサイクルの図
+![Activityのライフサイクル](https://developer.android.com/images/activity_lifecycle.png)
 
 Activityにはライフサイクルが存在します。  
 主に画面が呼び出されてから、必要なくなって破棄される(メモリ上から追い出される)までの一連の流れをライフサイクルとして扱います。  
