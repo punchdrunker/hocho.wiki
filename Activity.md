@@ -99,7 +99,43 @@ Activity内で下記のように記述するとxmlのTextViewの部分に、`Hel
 
 このように、プログラム側からレイアウト内の要素を書き換えることにより同じレイアウト定義でユーザー名、アイコンのようなユーザー毎に異なるものを表示することができます。
 
-# AndroidManifest内のActivityの定義の話
+# AndroidManifest内でActivityの宣言をする
+``` xml
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    package="tokyo.punchdrunker.hocho">
+    <!--  ↑のpackageでこのアプリケーションのパッケージを宣言するManifest内でのクラスパスを相対パスで扱う場合このパッケージからの相対パスになる -->
+
+    <application
+        android:name=".HochoApplication"
+        android:allowBackup="false"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/AppTheme"
+        tools:ignore="GoogleAppIndexingWarning">
+        <!-- nameにActivityのクラスのパスを指定する 絶対パスまたはmanifestタグのpackage属性のパッケージからの相対パスで記述 -->
+        <activity android:name=".MainActivity"
+            android:theme="@style/AppTheme">
+            <!-- アプリケーション起動時に開く画面はこのintent-filter設定を書く -->
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        <!-- 外部からのintentを受け取らないActivityはintent-filterを書かなくても良い -->
+        <activity android:name=".SettingsActivity"
+            android:theme="@style/AppTheme"
+            android:parentActivityName=".MainActivity">
+            <meta-data android:name="android.support.PARENT_ACTIVITY"
+                android:value="tokyo.punchdrunker.hocho.MainActivity" />
+        </activity>
+    </application>
+</manifest>
+```
+
 # タスクとバックスタックの話
 
 
