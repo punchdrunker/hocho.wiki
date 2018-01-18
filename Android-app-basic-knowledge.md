@@ -42,22 +42,22 @@ androidで採用されているbuildシステム
     作成されるアプリの設定(バージョン名等)  
     依存してるライブラリの一覧  
     その他アプリの設定  
-    例えば
-    ``` groovy
-    // androidのブロックでAndroid用の設定をする
-    android {
-        compileSdkVersion 27 //<- コンパイル対象のandroidSDKバージョン 下のtargetSdkVersionと同じにする
-        defaultConfig {
-            applicationId "tokyo.punchdrunker.hocho"  // <- アプリのID Play Store、端末上で一意になる識別子
-            minSdkVersion 21          // <- サポートする最小のandroidバージョン
-            targetSdkVersion 27       // <- ターゲットのandroidバージョン このバージョンによってRuntimePermissionなど一部挙動が変わる(基本的に最新に合わせたほうが良い)
-            buildToolsVersion versions.buildTools // <- buildに利用するツール郡の設定(Android plugin for Gradle 3.0.0以降なら設定しない場合最新が選択される)
-            versionCode 1  // <- アプリのバージョンコード
-            versionName "1.0"  // <- ユーザーが目にするバージョン名
-            testInstrumentationRunner "android.support.test.runner.AndroidJUnitRunner" // <- テスト用の設定
-        }
+    例えば  
+``` groovy
+// androidのブロックでAndroid用の設定をする
+android {
+    compileSdkVersion 27                            // compileに使われるandroidSDKのバージョン targetSdkVersionと揃える
+    defaultConfig {
+        applicationId "tokyo.punchdrunker.hocho"    // <- アプリのID Play Store、端末上で一意になる識別子
+        minSdkVersion 21                            // <- サポートする最小のandroidバージョン
+        targetSdkVersion 27                         // <- ターゲットのandroidバージョン このバージョンによってRuntimePermissionなど一部挙動が変わる(基本的に最新に合わせたほうが良い)
+        buildToolsVersion versions.buildTools       // <- buildに利用するツール郡の設定(Android plugin for Gradle 3.0.0以降なら設定しない場合プラグインに合わせたバージョンが自動で選択される)
+        versionCode 1                               // <- アプリのバージョンコード 内部的に使われるもので基本的にユーザーの目にするものではない アプリのインストール時やGoogle Play Consoleでのリリースで使われる
+        versionName "1.0"                           // <- ユーザーが目にするバージョン名
+        testInstrumentationRunner "android.support.test.runner.AndroidJUnitRunner"  // <- androidTestに使われるRunner
     }
-    ```
+}
+```
 
 ## AndroidManifest.xml
 - マニフェストの役割  
