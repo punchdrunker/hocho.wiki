@@ -49,6 +49,41 @@ androidで採用されているbuildシステム
 - マニフェストから何がわかるか?
   - アプリのコンポーネント（アプリを構成するActivity、Service、Broadcast Receiver、Contents Provider）
   - アプリがAPIの保護された部分へのアクセス、 他のアプリとやり取りする際に必要となるパーミッション
+  - アプリがサポートしているAndroidのバージョン
+
+``` xml
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    package="tokyo.punchdrunker.hocho">
+    <!-- アプリが利用するパーミッションの定義 この場合インターネットアクセスをするパーミッションを設定している -->
+    <uses-permission android:name="android.permission.INTERNET" />
+    <!-- アプリで使用するハードウェアまたはソフトウェアの機能を定義 この場合カメラがない端末ではGoogle Playからダウンロードできない --> 
+    <uses-feature android:name="android.hardware.camera" /> 
+
+    <application
+        android:name=".HochoApplication">
+        <!-- Activityの記述についてはActivityの章で説明 -->
+
+        <service>
+            <intent-filter> . . . </intent-filter>
+            <meta-data/>
+        </service>
+
+        <receiver>
+            <intent-filter> . . . </intent-filter>
+            <meta-data />
+        </receiver>
+
+        <provider>
+            <grant-uri-permission />
+            <meta-data />
+            <path-permission />
+        </provider>
+        <uses-library />
+    </application>
+</manifest>
+```
 
 # NextStepのための参考資料
 - [プロジェクトの概要](https://developer.android.com/studio/projects/index.html)  
@@ -64,3 +99,4 @@ androidで採用されているbuildシステム
 - [Android Studio Release Notes](https://developer.android.com/studio/releases/index.html)  
     開発環境であるAndroidStudioの機能追加などの情報を知るための資料
 
+# 参考になりそうなセッション
