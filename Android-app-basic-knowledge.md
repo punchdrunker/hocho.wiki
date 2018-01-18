@@ -88,4 +88,4 @@ androidで採用されているbuildシステム
     開発環境であるAndroidStudioの機能追加などの情報を知るための資料
 
 # 参考になりそうなセッション
-[Android Studio30分集中超絶技巧100選]（https://droidkaigi.jp/2018/timetable?session=16011）
+[Android Studio30分集中超絶技巧100選](https://droidkaigi.jp/2018/timetable?session=16011)
