@@ -29,7 +29,7 @@ androidで採用されているbuildシステム
     依存してるライブラリの一覧  
     その他アプリの設定  
     例えば
-    ```
+    ``` groovy
     // androidのブロックでAndroid用の設定をする
     android {
         compileSdkVersion 27 //<- コンパイル対象のandroidSDKバージョン 下のtargetSdkVersionと同じにする
