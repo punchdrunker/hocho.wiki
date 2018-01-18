@@ -59,10 +59,8 @@ androidで採用されているbuildシステム
 - [システム パーミッション](https://developer.android.com/guide/topics/security/permissions.html)  
     androidのパーミッションについて詳しく知るための資料  
     RuntimePermission対象になるパーミッションとそうでないパーミッションの違いなどを知ることが出来る
-
+- [アプリ マニフェスト](https://developer.android.com/guide/topics/manifest/manifest-intro.html)  
+   AndroidManifestについての詳細を知るための資料
 - [Android Studio Release Notes](https://developer.android.com/studio/releases/index.html)  
     開発環境であるAndroidStudioの機能追加などの情報を知るための資料
 
-***
-参考資料
-[アプリ マニフェスト](https://developer.android.com/guide/topics/manifest/manifest-intro.html)
