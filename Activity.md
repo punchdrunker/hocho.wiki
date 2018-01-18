@@ -136,8 +136,16 @@ Activity内で下記のように記述するとxmlのTextViewの部分に、`Hel
 </manifest>
 ```
 
-# タスクとバックスタックの話
-
+# NextStepための参考資料
+- [ActivityのAPIドキュメント](https://developer.android.com/reference/android/app/Activity.html)
+- [Intentとintent-filter](https://developer.android.com/guide/components/intents-filters.html)  
+  Activityを呼び出すために利用するIntentとそのIntentを受け取るための設定を書くために知っておく必要のある情報です
+- [一般的なインテント](https://developer.android.com/guide/components/intents-common.html)  
+  アプリ内から地図アプリを開く、カメラアプリを開くといったことをしたい場合に利用できるIntentの例
+- [タスクとバックスタック](https://developer.android.com/guide/components/tasks-and-back-stack.html)  
+  Activity間の遷移が行われた時の動作を理解するために必要な情報です。バックボタンを押した時の動作に影響したりします。
+- [AppCompatActivity](https://developer.android.com/reference/android/support/v7/app/AppCompatActivity.html)  
+  Activityを作る際に基底クラスにすることが推奨される基底クラス
 
 ***
 [参考資料](https://developer.android.com/guide/components/activities.html)
