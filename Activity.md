@@ -121,7 +121,8 @@ AndroidManifest.xml内のActivityの記述の例
 </manifest>
 ```
 
-# NextStepための参考資料
+# NextStep
+- [アクティビティ](https://developer.android.com/guide/components/activities.html)
 - [ActivityのAPIドキュメント](https://developer.android.com/reference/android/app/Activity.html)
 - [Intentとintent-filter](https://developer.android.com/guide/components/intents-filters.html)  
   Activityを呼び出すために利用するIntentとそのIntentを受け取るための設定を書くために知っておく必要のある情報です
@@ -132,5 +133,4 @@ AndroidManifest.xml内のActivityの記述の例
 - [AppCompatActivity](https://developer.android.com/reference/android/support/v7/app/AppCompatActivity.html)  
   Activityを作る際に基底クラスにすることが推奨される基底クラス
 
-***
-[参考資料](https://developer.android.com/guide/components/activities.html)
+# 参考になりそうなセッション
