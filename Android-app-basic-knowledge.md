@@ -19,12 +19,26 @@
     `app/src/main/res/` 以下に出力されているファイル
 
 ## gradle
-- gradleとは?  
+### gradleとは?  
 androidで採用されているbuildシステム
-- build.gradle から何がわかるか?
-  - プロジェクトトップのbuild.gradle  
+
+### gradle関連のファイルが何をしているか
+- `build.gradle`  
+  buildスクリプト、およびそのパラメータ等が設定されている  
+  プロジェクト直下にある全体のためのbuild.gradleと各モジュール(app/build.gradleなど)のbuild.gradleがある
+- `gradle/wrapper/gradle-wrapper.jar` `gradle/wrapper/gradle-wrapper.properties` `gradlew` ` gradlew.bat`  
+  gradle wrapperのためのファイルこれらのファイルによってPCにgradleをインストールせずにgradleを利用することが出来る
+  また、利用するgradleのバージョンの指定もgradle-wrapper.propertiesで行うため、これらのファイルは、すべてバージョン管理システムに格納するべきです。
+- `gradle.properties`  
+  build時のgradleの起動オプションやbuild時の変数などを定義する
+- `settings.gradle`  
+  gradleで利用するプロジェクトを設定する  
+  通常は`include ':app'`とだけ記述されているが、ライブラリモジュールを作成した場合などに`include ':app',':myLib'`などのようになる
+  
+### build.gradle から何がわかるか?
+- プロジェクトトップのbuild.gradle  
     プロジェクト全体の設定(buildに使うandroid用のプラグインの設定等)
-  - appの下のbuild.gradle  
+- appの下のbuild.gradle  
     作成されるアプリの設定(バージョン名等)  
     依存してるライブラリの一覧  
     その他アプリの設定  
@@ -44,6 +58,7 @@ androidで採用されているbuildシステム
         }
     }
     ```
+
 ## AndroidManifest.xml
 - マニフェストの役割  
    androidがアプリのコードを実行する前に必要な情報を記述し、androidに伝える
