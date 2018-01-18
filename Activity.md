@@ -9,21 +9,6 @@ Activityクラスを作成するにはActivity(もしくはそのサブクラス
 ActivityはAndroidManifest.xml内に定義を行ったActivityのみアクセスが可能です。Manifestファイル内に記述がない場合はアクセス時にエラーになります。  
 AndroidStudioのActivityを新規作成するウィザードから作成した場合は自動で必要最低限のmanifestの記述を追記してくれるので、AndroidStudioのウィザードから作成することをおすすめします
 
-AndroidManifest.xml内のActivityの記述の例
-``` xml
-<!-- nameにActivityのクラスのパスを指定する 絶対パスまたはmanifestタグのpackage属性のパッケージからの相対パスで記述 -->
-　    <activity android:name=".MainActivity"
-            android:theme="@style/AppTheme">
-            <!-- Intentを受け取るための設定 -->
-            <intent-filter>
-                <!-- アプリケーション起動時に表示するActivitiにつける属性 -->
-                <action android:name="android.intent.action.MAIN" />
-                <!-- ホームのアイコンから起動可能であることを示すカテゴリ -->
-                <category android:name="android.intent.category.LAUNCHER" />
-            </intent-filter>
-        </activity>
-```
-
 # Activityのライフサイクル
 ![Activityのライフサイクル](https://developer.android.com/images/activity_lifecycle.png)
 
@@ -98,8 +83,8 @@ Activity内で下記のように記述するとxmlのTextViewの部分に、`Hel
 を行っています。
 
 このように、プログラム側からレイアウト内の要素を書き換えることにより同じレイアウト定義でユーザー名、アイコンのようなユーザー毎に異なるものを表示することができます。
-
 # AndroidManifest内でActivityの宣言をする
+AndroidManifest.xml内のActivityの記述の例
 ``` xml
 <?xml version="1.0" encoding="utf-8"?>
 <manifest xmlns:android="http://schemas.android.com/apk/res/android"
