@@ -49,7 +49,8 @@ Presenterは、Viewへの参照を持ち、Modelが変更されたらViewの更�
 [Android Clean Architecture](https://github.com/android10/Android-CleanArchitecture)や[Fluxアーキテクチャ](https://facebook.github.io/flux/)など様々なアーキテクチャがあります。  
 短い時間では紹介しきれないので、是非アプリケーションに合うアーキテクチャを自分で探してみてください。
 
-# DIとは
+# DI(Dependency Injection)
+
 
 # architecture component
 
@@ -58,3 +59,8 @@ Presenterは、Viewへの参照を持ち、Modelが変更されたらViewの更�
   Androidでの様々なアーキテクチャでのサンプルのRepository
 [Android CleanArchitecture](https://github.com/android10/Android-CleanArchitecture)
 [Androidアーキテクチャことはじめ ― 選定する意味と、MVP、Clean Architecture、MVVM、Fluxの特徴を理解する](https://employment.en-japan.com/engineerhub/entry/2018/01/17/110000)
+
+# 参考になりそうなセッション
+[MVVMベストプラクティス](https://droidkaigi.jp/2018/timetable?session=16978)
+[Kotlin版CleanArchitectureのテンプレート作ったら爆速開発になった話＋α](https://droidkaigi.jp/2018/timetable?session=16844)
+[Dagger2を活用してAndroid SDKの依存関係をクリーンにする](https://droidkaigi.jp/2018/timetable?session=16709)
