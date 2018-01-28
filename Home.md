@@ -17,12 +17,13 @@
 
 さらに一歩踏み込みたい人のために、有用な資料や、関連するトピックの話が聞けそうなDroidKaigi2018のセッションも紹介していきます。
 
-# 開発環境の準備 2m
+# 目次
+## 開発環境の準備 2m
 
 * 開発用PCの推奨スペック
 * Android Studio
 
-# Android アプリの基礎知識 10m
+## Android アプリの基礎知識 10m
 
 * プロジェクトの構成
 * gradle
@@ -30,39 +31,39 @@
 * Activity, Fragment, ライフサイクル
 * アプリのリソース管理
 
-# アプリのレイアウト作成 5m
+## アプリのレイアウト作成 5m
 
 * xmlの書き方
 * 主要コンポーネント
 * ConstraintLayout
 * data binding
 
-# 通知 5m
+## 通知 5m
 
 * 通知チャンネルについて
   * できればfirebaseなどのリモート通知も。。。
 
-# 非同期処理 5m
+## 非同期処理 5m
 
 * スレッド
 * 非同期処理の歴史
 
-# ネットワーク通信 5m
+## ネットワーク通信 5m
 
 * okhttp + retrofit
 
-# アーキテクチャ設計と DI 5m
+## アーキテクチャ設計と DI 5m
 
 * Fat activity問題
 * MVC / MVVM / MVP
 * architecture component
 
-# テスト 5m
+## テスト 5m
 
 * checkstyle, lint
 * junit
 
-# デバッグ / 解析 10m
+## デバッグ / 解析 10m
 
 ためしにクラッシュしてみる→スタックトレースが出る→調べる(ブレークポイント)→直す
 
