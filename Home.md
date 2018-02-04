@@ -55,7 +55,7 @@
 * MVC / MVVM / MVP
 * architecture component
 
-## 6.テスト 5m
+## 6.テストとCI 5m
 
 * checkstyle, lint
 * junit
