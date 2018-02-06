@@ -42,7 +42,6 @@
 ## 3.通知 5m
 
 * 通知チャンネルについて
-  * できればfirebaseなどのリモート通知も。。。
 
 ## 4.非同期処理とネットワーク通信 8m
 
@@ -58,8 +57,9 @@
 
 ## 6.テストとCI 5m
 
-* checkstyle, lint
+* lint
 * junit
+* CI
 
 ## 7.デバッグ / 解析 10m
 
@@ -68,5 +68,3 @@
 * Android Studioの操作
 * adbなどコマンド系
 * StethoやTimberなどのライブラリ系
-* crashlytics
-* analytics
